@@ -22,8 +22,15 @@ Ensure you have [Node.js](https://nodejs.org/) installed on your system.
 ### 2. Setup
 Clone this repository and install the dependencies:
 ```bash
-git clone <your-repo-link>
-cd safora-qa-assignment
+git clone https://github.com/harshisandunika-dev/safora-qa-assignment-harshi.git
+cd safora-qa-assignment-harshi
+
 npm install
+
 npx playwright install
+
+npx playwright test Contact_Us.spec.js --headed
+
+npx playwright show-report
+
 ```
